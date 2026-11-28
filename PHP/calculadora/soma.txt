@@ -1,0 +1,10 @@
+10 | 10 | soma
+69 | 79 | multiplicacao
+10 | 123456789 | soma
+5679 | 5 | divisao
+3567 | 346 | multiplicacao
+456 | 432 | subtracao
+67898 | 3524 | soma
+7564 | 345 | divisao
+234562 | 247367357 | subtracao
+10 | 10 | divisao
