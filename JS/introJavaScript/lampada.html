@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lampada</title>
+</head>
+<body>
+        <script>
+        function trocaImagem(){
+            var ligar = document.getElementById("lamp");
+            if(ligar.src.match("bulbon")){
+                ligar.src = "https://www.w3schools.com/js/pic_bulboff.gif";
+            }
+            else{
+                ligar.src = "https://www.w3schools.com/js/pic_bulbon.gif";
+            }
+        }
+    </script>
+    <h2>Clique na lampada para acender e apagar</h2>
+    <img id="lamp" onclick="trocaImagem()" src="https://www.w3schools.com/js/pic_bulboff.gif">
+
+</body>
+</html>
