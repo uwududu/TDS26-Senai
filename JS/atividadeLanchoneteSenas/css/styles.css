@@ -1,3 +1,7 @@
 *{
     font-family: Comic Sans ms;
 }
+.renatao{
+    display: flex;
+    justify-content: center;
+}
