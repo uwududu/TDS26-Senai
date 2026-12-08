@@ -236,6 +236,7 @@ a {
 }
 .socials a {
     color: #ccc;
+    text-align: center;
     text-decoration: none;
     display: block;
     margin-top: 8px;
