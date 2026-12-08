@@ -11,9 +11,6 @@ function aplicaDesconto(valor, percentual){
 function calculaTroco(valorPago, valorTotal){
     return valorPago - valorTotal;
 }
-function pulaLinha(){
-    document.write("<br><br>");
-}
 function mostra(pneumoultramicroscopicossilicovulcanoconiotico){
     document.write(pneumoultramicroscopicossilicovulcanoconiotico);
     document.write("<br><br>");
