@@ -140,6 +140,33 @@ a {
 .card h3 {
     margin: 8px 0;
 }
+.cardzao{
+    grid-column: span 3;
+    background: #16161a;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+    border: 1px solid #25252d;
+    text-align: left;
+}
+.cardzao:hover{
+    transform: scale(1.03);
+    border-color: #8a2be2;
+}
+.cardzao h3{
+    text-align: center;
+    margin: 8px 0;
+}
+.cardzao p{
+    text-align: center;
+}
+.logo-innovacont{
+    display: block;
+    margin: 0 auto;
+    height: 250px;
+    width: 250px;
+    border-radius: 10px;
+}
 .contato {
     padding: 60px 0;
     text-align: center;
